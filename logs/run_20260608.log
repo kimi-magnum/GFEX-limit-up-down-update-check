@@ -1,0 +1,3 @@
+2026-06-08 08:56:48,098 [INFO] Starting GFEX daily parameter update.
+2026-06-08 08:56:50,472 [INFO] Saved 日交易参数_20260608.xlsx (futures=48).
+2026-06-08 08:56:50,640 [INFO] Passed: 合约与涨跌停板比例均与上一份文件一致 (日交易参数_20260605.xlsx)。

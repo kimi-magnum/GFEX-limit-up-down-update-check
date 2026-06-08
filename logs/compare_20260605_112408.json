@@ -1,0 +1,22 @@
+{
+  "status": "changed",
+  "message": "Alert: 合约或涨跌停板比例发生变化，共 1 项 (对比文件: 日交易参数_20260604.xlsx)。",
+  "current_file": "D:\\中信期货\\排队站好\\BW\\position limit\\GFEX更新\\data\\日交易参数_20260605.xlsx",
+  "previous_file": "D:\\中信期货\\排队站好\\BW\\position limit\\GFEX更新\\data\\日交易参数_20260604.xlsx",
+  "changes": [
+    {
+      "sheet": "期货",
+      "type": "rate_changed",
+      "contract": "lc2606",
+      "previous_rate": 0.99,
+      "current_rate": 0.13
+    }
+  ],
+  "compare_fields": [
+    "合约",
+    "涨跌停板比例"
+  ],
+  "trade_date": "20260605",
+  "futures_count": 48,
+  "options_count": 4870
+}

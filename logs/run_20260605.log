@@ -1,0 +1,52 @@
+2026-06-05 11:15:39,929 [INFO] Starting GFEX daily parameter update.
+2026-06-05 11:15:41,259 [ERROR] Task failed: Unable to determine the effective trading date within 14 days.
+Traceback (most recent call last):
+  File "D:\中信期货\排队站好\BW\position limit\GFEX更新\run_gfex_update.py", line 240, in run
+    trade_date = get_effective_trade_date(session)
+  File "D:\中信期货\排队站好\BW\position limit\GFEX更新\run_gfex_update.py", line 94, in get_effective_trade_date
+    raise RuntimeError("Unable to determine the effective trading date within 14 days.")
+RuntimeError: Unable to determine the effective trading date within 14 days.
+2026-06-05 11:16:14,010 [INFO] Starting GFEX daily parameter update.
+2026-06-05 11:16:15,304 [INFO] Saved 日交易参数_20260605.xlsx (futures=48, options=4870).
+2026-06-05 11:16:15,304 [INFO] No previous file found; comparison skipped.
+2026-06-05 11:16:30,333 [INFO] Starting GFEX daily parameter update.
+2026-06-05 11:16:31,545 [INFO] Saved 日交易参数_20260605.xlsx (futures=48, options=4870).
+2026-06-05 11:16:32,362 [INFO] Passed: content matches previous file (日交易参数_20260604.xlsx).
+2026-06-05 11:23:32,530 [INFO] Starting GFEX daily parameter update.
+2026-06-05 11:23:34,258 [INFO] Saved 日交易参数_20260605.xlsx (futures=48, options=4870).
+2026-06-05 11:23:35,038 [INFO] Passed: 合约与涨跌停板比例均与上一份文件一致 (日交易参数_20260604.xlsx)。
+2026-06-05 11:23:44,976 [INFO] Starting GFEX daily parameter update.
+2026-06-05 11:23:46,222 [INFO] Saved 日交易参数_20260605.xlsx (futures=48, options=4870).
+2026-06-05 11:23:46,956 [INFO] Passed: 合约与涨跌停板比例均与上一份文件一致 (日交易参数_20260604.xlsx)。
+2026-06-05 11:23:59,744 [INFO] Starting GFEX daily parameter update.
+2026-06-05 11:24:00,993 [INFO] Saved 日交易参数_20260605.xlsx (futures=48, options=4870).
+2026-06-05 11:24:01,744 [WARNING] Alert: 合约或涨跌停板比例发生变化，共 1 项 (对比文件: 日交易参数_20260604.xlsx)。
+2026-06-05 11:24:01,744 [WARNING] [期货] lc2606 涨跌停板比例 0.99 -> 0.13
+2026-06-05 11:26:36,220 [INFO] Starting GFEX daily parameter update.
+2026-06-05 11:26:37,497 [INFO] Saved 日交易参数_20260605.xlsx (futures=48, options=4870).
+2026-06-05 11:26:38,228 [WARNING] Alert: 合约或涨跌停板比例发生变化，共 1 项 (对比文件: 日交易参数_20260604.xlsx)。
+2026-06-05 11:26:38,228 [WARNING] [期货] lc2606 涨跌停板比例 0.99 -> 0.13
+2026-06-05 11:26:47,190 [INFO] Starting GFEX daily parameter update.
+2026-06-05 11:26:47,351 [INFO] Today's task already completed for trade date 20260605; skipping this run.
+2026-06-05 11:27:39,182 [INFO] Starting GFEX daily parameter update.
+2026-06-05 11:27:40,373 [INFO] Saved 日交易参数_20260605.xlsx (futures=48, options=4870).
+2026-06-05 11:27:41,068 [WARNING] Alert: 合约或涨跌停板比例发生变化，共 1 项 (对比文件: 日交易参数_20260604.xlsx)。
+2026-06-05 11:27:41,068 [WARNING] [期货] lc2606 涨跌停板比例 0.99 -> 0.13
+2026-06-05 11:28:24,039 [INFO] Starting GFEX daily parameter update.
+2026-06-05 11:28:25,309 [INFO] Saved 日交易参数_20260605.xlsx (futures=48, options=4870).
+2026-06-05 11:28:25,923 [INFO] Passed: 合约与涨跌停板比例均与上一份文件一致 (日交易参数_20260604.xlsx)。
+2026-06-05 11:30:44,284 [INFO] Starting GFEX daily parameter update.
+2026-06-05 11:30:44,911 [INFO] Saved 日交易参数_20260605.xlsx (futures=48).
+2026-06-05 11:30:44,967 [INFO] Passed: 合约与涨跌停板比例均与上一份文件一致 (日交易参数_20260604.xlsx)。
+2026-06-05 11:31:39,665 [INFO] Starting GFEX daily parameter update.
+2026-06-05 11:31:40,442 [INFO] Saved 日交易参数_20260605.xlsx (futures=48).
+2026-06-05 11:31:40,494 [INFO] Passed: 合约与涨跌停板比例均与上一份文件一致 (日交易参数_20260604.xlsx)。
+2026-06-05 13:03:30,250 [INFO] Starting GFEX daily parameter update.
+2026-06-05 13:03:31,677 [INFO] Saved 日交易参数_20260605.xlsx (futures=48).
+2026-06-05 13:03:31,738 [INFO] Passed: 合约与涨跌停板比例均与上一份文件一致 (日交易参数_20260604.xlsx)。
+2026-06-05 13:06:12,431 [INFO] Starting GFEX daily parameter update.
+2026-06-05 13:06:12,595 [INFO] Today's task already completed for trade date 20260605; skipping this run.
+2026-06-05 13:06:25,947 [INFO] Starting GFEX daily parameter update.
+2026-06-05 13:06:26,154 [INFO] Today's task already completed for trade date 20260605; skipping this run.
+2026-06-05 13:07:11,781 [INFO] Starting GFEX daily parameter update.
+2026-06-05 13:07:11,915 [INFO] Today's task already completed for trade date 20260605; skipping this run.

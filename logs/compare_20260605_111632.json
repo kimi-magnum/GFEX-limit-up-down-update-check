@@ -1,0 +1,9 @@
+{
+  "status": "passed",
+  "message": "Passed: content matches previous file (日交易参数_20260604.xlsx).",
+  "current_file": "D:\\中信期货\\排队站好\\BW\\position limit\\GFEX更新\\data\\日交易参数_20260605.xlsx",
+  "previous_file": "D:\\中信期货\\排队站好\\BW\\position limit\\GFEX更新\\data\\日交易参数_20260604.xlsx",
+  "trade_date": "20260605",
+  "futures_count": 48,
+  "options_count": 4870
+}

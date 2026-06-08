@@ -1,0 +1,24 @@
+{
+  "status": "passed",
+  "message": "Passed: 合约与涨跌停板比例均与上一份文件一致 (日交易参数_20260605.xlsx)。",
+  "current_file": "D:\\中信期货\\排队站好\\BW\\position limit\\GFEX更新\\data\\日交易参数_20260608.xlsx",
+  "previous_file": "D:\\中信期货\\排队站好\\BW\\position limit\\GFEX更新\\data\\日交易参数_20260605.xlsx",
+  "changes": [],
+  "compare_fields": [
+    "合约",
+    "涨跌停板比例"
+  ],
+  "trade_date": "20260608",
+  "futures_count": 48,
+  "listing_events": {
+    "watch_dates": {
+      "today": "20260608",
+      "tomorrow": "20260609"
+    },
+    "events": {
+      "today": [],
+      "tomorrow": []
+    },
+    "has_events": false
+  }
+}
