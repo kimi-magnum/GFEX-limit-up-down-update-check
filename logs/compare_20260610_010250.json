@@ -1,0 +1,24 @@
+{
+  "status": "passed",
+  "message": "Passed: 合约与涨跌停板比例均与上一份文件一致 (日交易参数_20260608.xlsx)。",
+  "current_file": "/workspace/data/日交易参数_20260610.xlsx",
+  "previous_file": "/workspace/data/日交易参数_20260608.xlsx",
+  "changes": [],
+  "compare_fields": [
+    "合约",
+    "涨跌停板比例"
+  ],
+  "trade_date": "20260610",
+  "futures_count": 48,
+  "listing_events": {
+    "watch_dates": {
+      "today": "20260610",
+      "tomorrow": "20260611"
+    },
+    "events": {
+      "today": [],
+      "tomorrow": []
+    },
+    "has_events": false
+  }
+}
