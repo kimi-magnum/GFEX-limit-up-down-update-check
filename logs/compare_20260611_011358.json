@@ -1,0 +1,55 @@
+{
+  "status": "passed",
+  "message": "Passed: 合约与涨跌停板比例均与上一份文件一致 (日交易参数_20260608.xlsx)。",
+  "current_file": "/workspace/data/日交易参数_20260611.xlsx",
+  "previous_file": "/workspace/data/日交易参数_20260608.xlsx",
+  "changes": [],
+  "compare_fields": [
+    "合约",
+    "涨跌停板比例"
+  ],
+  "trade_date": "20260611",
+  "futures_count": 48,
+  "listing_events": {
+    "watch_dates": {
+      "today": "20260611",
+      "tomorrow": "20260612"
+    },
+    "events": {
+      "today": [],
+      "tomorrow": [
+        {
+          "kind": "contract_delist",
+          "variety": "多晶硅",
+          "contract": "ps2606",
+          "date": "20260612"
+        },
+        {
+          "kind": "contract_delist",
+          "variety": "工业硅",
+          "contract": "si2606",
+          "date": "20260612"
+        },
+        {
+          "kind": "contract_delist",
+          "variety": "碳酸锂",
+          "contract": "lc2606",
+          "date": "20260612"
+        },
+        {
+          "kind": "contract_delist",
+          "variety": "钯",
+          "contract": "pd2606",
+          "date": "20260612"
+        },
+        {
+          "kind": "contract_delist",
+          "variety": "铂",
+          "contract": "pt2606",
+          "date": "20260612"
+        }
+      ]
+    },
+    "has_events": true
+  }
+}
