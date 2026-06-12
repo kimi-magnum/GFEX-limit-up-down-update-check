@@ -1,0 +1,104 @@
+{
+  "status": "changed",
+  "message": "Alert: 合约或涨跌停板比例发生变化，共 8 项 (对比文件: 日交易参数_20260608.xlsx)。",
+  "current_file": "/workspace/data/日交易参数_20260612.xlsx",
+  "previous_file": "/workspace/data/日交易参数_20260608.xlsx",
+  "changes": [
+    {
+      "type": "rate_changed",
+      "contract": "ps2607",
+      "previous_rate": 0.09,
+      "current_rate": 0.12
+    },
+    {
+      "type": "rate_changed",
+      "contract": "ps2608",
+      "previous_rate": 0.09,
+      "current_rate": 0.12
+    },
+    {
+      "type": "rate_changed",
+      "contract": "ps2609",
+      "previous_rate": 0.09,
+      "current_rate": 0.12
+    },
+    {
+      "type": "rate_changed",
+      "contract": "ps2610",
+      "previous_rate": 0.09,
+      "current_rate": 0.12
+    },
+    {
+      "type": "rate_changed",
+      "contract": "ps2611",
+      "previous_rate": 0.09,
+      "current_rate": 0.12
+    },
+    {
+      "type": "rate_changed",
+      "contract": "ps2612",
+      "previous_rate": 0.09,
+      "current_rate": 0.12
+    },
+    {
+      "type": "rate_changed",
+      "contract": "ps2702",
+      "previous_rate": 0.09,
+      "current_rate": 0.12
+    },
+    {
+      "type": "rate_changed",
+      "contract": "ps2704",
+      "previous_rate": 0.09,
+      "current_rate": 0.12
+    }
+  ],
+  "compare_fields": [
+    "合约",
+    "涨跌停板比例"
+  ],
+  "trade_date": "20260612",
+  "futures_count": 48,
+  "listing_events": {
+    "watch_dates": {
+      "today": "20260612",
+      "tomorrow": "20260613"
+    },
+    "events": {
+      "today": [
+        {
+          "kind": "contract_delist",
+          "variety": "多晶硅",
+          "contract": "ps2606",
+          "date": "20260612"
+        },
+        {
+          "kind": "contract_delist",
+          "variety": "工业硅",
+          "contract": "si2606",
+          "date": "20260612"
+        },
+        {
+          "kind": "contract_delist",
+          "variety": "碳酸锂",
+          "contract": "lc2606",
+          "date": "20260612"
+        },
+        {
+          "kind": "contract_delist",
+          "variety": "钯",
+          "contract": "pd2606",
+          "date": "20260612"
+        },
+        {
+          "kind": "contract_delist",
+          "variety": "铂",
+          "contract": "pt2606",
+          "date": "20260612"
+        }
+      ],
+      "tomorrow": []
+    },
+    "has_events": true
+  }
+}
