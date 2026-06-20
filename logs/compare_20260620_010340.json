@@ -1,0 +1,75 @@
+{
+  "status": "changed",
+  "message": "Alert: 合约或涨跌停板比例发生变化，共 10 项 (对比文件: 日交易参数_20260608.xlsx)。",
+  "current_file": "/workspace/data/日交易参数_20260622.xlsx",
+  "previous_file": "/workspace/data/日交易参数_20260608.xlsx",
+  "changes": [
+    {
+      "type": "added",
+      "contract": "lc2706",
+      "current_rate": 0.13
+    },
+    {
+      "type": "added",
+      "contract": "pd2706",
+      "current_rate": 0.17
+    },
+    {
+      "type": "added",
+      "contract": "ps2706",
+      "current_rate": 0.09
+    },
+    {
+      "type": "added",
+      "contract": "pt2706",
+      "current_rate": 0.34
+    },
+    {
+      "type": "added",
+      "contract": "si2706",
+      "current_rate": 0.08
+    },
+    {
+      "type": "removed",
+      "contract": "lc2606",
+      "previous_rate": 0.13
+    },
+    {
+      "type": "removed",
+      "contract": "pd2606",
+      "previous_rate": 0.17
+    },
+    {
+      "type": "removed",
+      "contract": "ps2606",
+      "previous_rate": 0.09
+    },
+    {
+      "type": "removed",
+      "contract": "pt2606",
+      "previous_rate": 0.17
+    },
+    {
+      "type": "removed",
+      "contract": "si2606",
+      "previous_rate": 0.08
+    }
+  ],
+  "compare_fields": [
+    "合约",
+    "涨跌停板比例"
+  ],
+  "trade_date": "20260622",
+  "futures_count": 48,
+  "listing_events": {
+    "watch_dates": {
+      "today": "20260620",
+      "tomorrow": "20260621"
+    },
+    "events": {
+      "today": [],
+      "tomorrow": []
+    },
+    "has_events": false
+  }
+}
